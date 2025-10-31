@@ -8,6 +8,8 @@ Documentation files:
 [Konzertkastagnetten_virtuelles_Instrument_Bedienung_MuseScore_4.5.2.pdf](https://github.com/user-attachments/files/23151875/Konzertkastagnetten_virtuelles_Instrument_Bedienung_MuseScore_4.5.2.pdf)
 [Castanuelas_de_Concierto_instalacion_MuseScore_4.5.2.pdf](https://github.com/user-attachments/files/23151877/Castanuelas_de_Concierto_instalacion_MuseScore_4.5.2.pdf)
 [Castanuelas_de_Concierto_virtuales_guia_de_usuario_MuseScore_4.5.2.pdf](https://github.com/user-attachments/files/23152385/Castanuelas_de_Concierto_virtuales_guia_de_usuario_MuseScore_4.5.2.pdf)
+[Konzertkastagnetten_Installation_MuseScore_4.5.2.pdf](https://github.com/user-attachments/files/23265736/Konzertkastagnetten_Installation_MuseScore_4.5.2.pdf)
+
 
 Sounfonts and configuration files
 
