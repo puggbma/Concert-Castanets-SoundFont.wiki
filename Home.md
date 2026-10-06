@@ -18,4 +18,8 @@ Sounfonts and configuration files
 Examples files:
 [Concert_Castanets_kit_score_test_4.5.2.zip](https://github.com/user-attachments/files/23152393/Concert_Castanets_kit_score_test_4.5.2.zip)
 
+New SoundFonts and configuration files for Concert_Castanets_Soprano_Mezzo_Alto_kit 
+
+[Concert_Castanets_Soprano_Mezzo_Alto_kit.zip](https://github.com/user-attachments/files/33128118/Concert_Castanets_Soprano_Mezzo_Alto_kit.zip)
+
 
