@@ -1,4 +1,16 @@
-Welcome to the Concert-Castanets-SoundFont wiki!
+Welcome to the wiki!
+ 
+Concert-Castanets-SoundFont **** New version Ver.1.0 **** (November 2026)
+
+The new version contain Soundfonts for high, mezzo and alto timbres created by different types of castanets.
+The standard names of the "toques", TA, PI, TIN, TAN replace the old used names Cast_Rechts, Cast_links, etc. in the customer instrument.xml file .drm file and Concert_Castanets Percussion panel
+
+ 
+[Concert_Castanets_Ver_1.0_espanol_2026.zip](https://github.com/user-attachments/files/34593255/Concert_Castanets_Ver_1.0_espanol_2026.zip)
+[Concert_Castanets_Ver_1.0_english_2026.zip](https://github.com/user-attachments/files/34593263/Concert_Castanets_Ver_1.0_english_2026.zip)
+[Concert_Castanets_Ver_1.0_deutsch_2026.zip](https://github.com/user-attachments/files/34593268/Concert_Castanets_Ver_1.0_deutsch_2026.zip)
+
+Old Versions:
 
 Documentation files:
 
